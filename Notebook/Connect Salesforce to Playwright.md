@@ -34,3 +34,5 @@ you need to copy and paste and then create a
 ![[Pasted image 20261206225625.png]]
 
 ## Give the correct access
+![[Pasted image 20261206230054.png]]
+Now we are don
