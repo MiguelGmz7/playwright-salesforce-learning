@@ -44,4 +44,8 @@ and relax the ip restrictions
 ![[Pasted image 20261206230733.png]]
 
 # Get the consumer key and secret
-Still on ***Manage External Client Apps***  go to 
+Still on ***Manage External Client Apps***  go to: 
+Settings > App Settings
+![[Pasted image 20261206231003.png]]
+
+You will recieve
