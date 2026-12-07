@@ -8,9 +8,9 @@
 # Enable JWT Bearer Flow
 ![[Pasted image 20261206224234.png]]
 ## How to create the certificate 
-go 
+go to your playwright project and run this in the terminal
 ```shell
 mdkir cert
 openssl genrsa -out server.key 2048
-
 ```
+this will be staying in the local, it will cre
