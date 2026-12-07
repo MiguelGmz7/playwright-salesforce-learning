@@ -51,4 +51,4 @@ Settings > App Settings
 You will receive an email 
 ![[Pasted image 20261206231034.png]]
 
-Now you will get the cosumer keys and cosumer secret in a different tab, just copy and past them
+Now you will get the cosumer keys and cosumer secret in a different tab, just copy and paste the cosumer keys in the .env
