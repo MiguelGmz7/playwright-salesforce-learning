@@ -42,3 +42,6 @@ We need to include that we want the system admins to be able to use this
 
 and relax the ip restrictions 
 ![[Pasted image 20261206230733.png]]
+
+# Get the consumer key and secret
+Still on ***Manage External Client Apps***  go to 
