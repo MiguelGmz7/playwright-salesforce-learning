@@ -21,6 +21,8 @@
     "@types/node": "^26.2.0"
   },
   "dependencies": {
-    "dotenv": "^17.4.2"
+    "@playwright/mcp": "^0.0.86",
+    "dotenv": "^17.4.2",
+    "playwright": "^1.65.2"
   }
 }
