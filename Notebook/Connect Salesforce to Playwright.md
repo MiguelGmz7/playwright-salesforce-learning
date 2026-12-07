@@ -17,7 +17,7 @@ this will be staying in the local, it will create a server.key
 
 ## Use the server.key to create the certificate
 ```shell
-openssl req -new -x509 -key servey.key -days 3650
+openssl req -new -x509 -key servey.key -out server.crt -days 3650
 ```
 fill this form 
 ![[Pasted image 20261206224956.png]]
