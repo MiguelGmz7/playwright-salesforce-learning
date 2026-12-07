@@ -28,4 +28,4 @@ you need to copy and paste and then create a
 ![[Pasted image 20261206225248.png]]
 
 ## Upload the server.crt to saleforce 
-![[Pasted image 20261206225406.png]]
+![[Pasted image 20261206225513.png]]
