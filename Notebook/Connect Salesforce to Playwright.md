@@ -29,3 +29,6 @@ you need to copy and paste and then create a
 
 ## Upload the server.crt to saleforce 
 ![[Pasted image 20261206225513.png]]
+
+## Fill the basic form in salesforce 
+![[Pasted image 20261206225625.png]]
