@@ -13,4 +13,9 @@ go to your playwright project and run this in the terminal
 mdkir cert
 openssl genrsa -out server.key 2048
 ```
-this will be staying in the local, it will cre
+this will be staying in the local, it will create a server.key
+
+now you need to use the server.key to create the certificate
+```shell
+openssl req -new -x509 -key s
+```
