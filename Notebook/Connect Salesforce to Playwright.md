@@ -7,3 +7,4 @@
 ![[Pasted image 20261206224151.png]]
 # Enable JWT Bearer Flow
 ![[Pasted image 20261206224234.png]]
+## How to create the certificate 
