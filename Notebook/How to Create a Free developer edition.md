@@ -8,3 +8,4 @@
 ![[Pasted image 20260811155431.png]]
 
 3. Then it will asked you to setup your password, after that you are free to go
+[[Connect ]]
