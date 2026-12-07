@@ -35,4 +35,7 @@ this will create the
 
 ## Give the correct access
 ![[Pasted image 20261206230054.png]]
-Now we are don
+
+# Change the policies
+![[Pasted image 20261206230646.png]]
+We need to include that we want the system admins to be able to edit 
