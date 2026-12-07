@@ -25,3 +25,4 @@ after filling the form you will get the certificate
 ![[Pasted image 20261206225123.png]]
 you need to copy and paste and then create a 
 ***server.crt*** file
+![[Pasted image 20261206225248.png]]
