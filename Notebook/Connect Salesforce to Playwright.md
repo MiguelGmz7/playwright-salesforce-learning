@@ -32,3 +32,5 @@ you need to copy and paste and then create a
 
 ## Fill the basic form in salesforce 
 ![[Pasted image 20261206225625.png]]
+
+## Give the correct access
