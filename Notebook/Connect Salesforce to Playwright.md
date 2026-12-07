@@ -38,4 +38,7 @@ this will create the
 
 # Change the policies
 ![[Pasted image 20261206230646.png]]
-We need to include that we want the system admins to be able to edit 
+We need to include that we want the system admins to be able to use this
+
+and relax the ip restrictions 
+![[Pasted image 20261206230733.png]]
