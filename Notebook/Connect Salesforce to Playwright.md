@@ -48,4 +48,7 @@ Still on ***Manage External Client Apps***  go to:
 Settings > App Settings
 ![[Pasted image 20261206231003.png]]
 
-You will recieve
+You will receive an email 
+![[Pasted image 20261206231034.png]]
+
+Now you will get the cosumer keys and cosumer secret in a different tab, jus
