@@ -19,3 +19,5 @@ now you need to use the server.key to create the certificate
 ```shell
 openssl req -new -x509 -key servey.key -days 3650
 ```
+fill this form 
+![[Pasted image 20261206224956.png]]
