@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Setup.md",
+                "file": "How to Create a Free developer edition.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Setup"
+              "title": "How to Create a Free developer edition"
             }
           }
         ],
@@ -249,11 +249,11 @@
   },
   "active": "2166cd3f8f9aae9c",
   "lastOpenFiles": [
+    "Setup.md",
     "How to use .env.md",
     "Locators.md",
     "Handling UI Components.md",
     "How to Create a Free developer edition.md",
-    "Setup.md",
     "Images/Pasted image 20260819210707.png",
     "Images/Pasted image 20260819151219.png",
     "Images",
