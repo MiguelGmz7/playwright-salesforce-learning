@@ -17,5 +17,5 @@ this will be staying in the local, it will create a server.key
 
 now you need to use the server.key to create the certificate
 ```shell
-openssl req -new -x509 -key s
+openssl req -new -x509 -key servey.key -days 3650
 ```
