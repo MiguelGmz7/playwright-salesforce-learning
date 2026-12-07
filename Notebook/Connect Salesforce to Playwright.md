@@ -23,8 +23,8 @@ fill this form
 ![[Pasted image 20261206224956.png]]
 after filling the form you will get the certificate
 ![[Pasted image 20261206225123.png]]
-you need to copy and paste and then create a 
-***server.crt*** file
+this will create the 
+***server.crt*** file (The image has an error)
 ![[Pasted image 20261206225248.png]]
 
 ## Upload the server.crt to saleforce 
