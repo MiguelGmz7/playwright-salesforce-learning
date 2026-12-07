@@ -21,4 +21,7 @@ openssl req -new -x509 -key servey.key -days 3650
 ```
 fill this form 
 ![[Pasted image 20261206224956.png]]
-
+after filling the form you will get the certificate
+![[Pasted image 20261206225123.png]]
+you need to copy and paste and then create a 
+***server.crt*** file
