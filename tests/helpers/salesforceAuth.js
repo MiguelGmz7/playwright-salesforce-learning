@@ -99,6 +99,13 @@ async function jwtAuthenticate(options = {}) {
 
   if (!response.ok) {
     const diagnosticUrl = result.error_uri ? ` (${result.error_uri})` : "";
+    if (result.error_description === "External client app is not installed in this org") {
+      throw new Error(
+        "Salesforce JWT rejected the consumer key: create or install the External Client App in the target org, " +
+        "enable JWT Bearer Flow, upload cert/server.crt, and set SF_CONSUMER_KEY to that app's Consumer Key." +
+        diagnosticUrl,
+      );
+    }
     throw new Error(
       `Salesforce JWT exchange failed: ${result.error_description || result.error}${diagnosticUrl}`,
     );

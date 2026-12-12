@@ -52,3 +52,14 @@ You will receive an email
 ![[Pasted image 20261206231034.png]]
 
 Now you will get the cosumer keys and cosumer secret in a different tab, just copy and paste the cosumer keys in the .env
+
+**YOU NEED THE CODE THAT IS STORED HERE**
+AND A .ENV like this: 
+```
+SF_USERNAME="User@test.com"
+SF_CONSUMER_KEY="Consumer key in your external client app"
+SF_LOGIN_URL="https://login.salesforce.com"
+SF_SANDBOX=false
+SF_HOME_URL="https://orgfarm-104915ccd4-dev-ed.develop.lightning.force.com/"
+SF_PRIVATE_KEY_PATH=cert/server.key
+```

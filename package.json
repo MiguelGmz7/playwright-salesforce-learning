@@ -17,12 +17,11 @@
   },
   "homepage": "https://github.com/MiguelGmz7/playwright-salesforce-learning#readme",
   "devDependencies": {
-    "@playwright/test": "^1.62.1",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^26.2.0"
   },
   "dependencies": {
     "@playwright/mcp": "^0.0.86",
-    "dotenv": "^17.4.2",
-    "playwright": "^1.65.2"
+    "dotenv": "^17.4.2"
   }
 }
