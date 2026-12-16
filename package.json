@@ -23,6 +23,7 @@
   "dependencies": {
     "@cucumber/cucumber": "^13.3.0",
     "@playwright/mcp": "^0.0.86",
+    "cucumber": "^6.0.7",
     "dotenv": "^17.4.2"
   }
 }
