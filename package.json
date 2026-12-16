@@ -21,6 +21,7 @@
     "@types/node": "^26.2.0"
   },
   "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
     "@playwright/mcp": "^0.0.86",
     "dotenv": "^17.4.2"
   }
