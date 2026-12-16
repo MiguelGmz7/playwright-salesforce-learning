@@ -13,9 +13,9 @@ class LoginPage {
         await this.page.goto("https://www.saucedemo.com/")
     }
 
-    async fillLogin(standard_user){
+    async fillLogin(standard_user, passsword){
         await this.username.fill(standard_user);
-        await this.password.fill("");
+        await this.password.fill(passsword);
         await this.loginButton.click();
     }
 
