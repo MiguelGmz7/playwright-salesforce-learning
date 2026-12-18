@@ -20,3 +20,8 @@ Then('the error {string} is displayed', async function (error) {
   await this.loginPage.errorMessage(error);
 })
 
+Then('the user is correctly loged into the app', async function () {
+  // Write code here that turns the phrase above into concrete actions
+  await this.loginPage.validateLogin();
+})
+

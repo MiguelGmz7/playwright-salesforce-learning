@@ -9,7 +9,7 @@ Before(async function () {
     this.page = await this.context.newPage();
 });
 
-After(async function () {
+After({tags: "@foo"}, async function () {
   // Code to run after each scenario
   console.log('After scenario hook executed');
 });

@@ -22,6 +22,10 @@ class LoginPage {
     async errorMessage(error){
         await expect(this.infoBanner).toContainText(error);
     }
+
+    async validateLogin(){
+        await expect(this.page).toHaveURL('https://www.saucedemo.com/inventory.html');
+    }
 }
 
 module.exports = { LoginPage };
