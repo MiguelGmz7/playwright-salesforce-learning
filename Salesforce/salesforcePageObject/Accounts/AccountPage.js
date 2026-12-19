@@ -1,4 +1,4 @@
-const { jwtAuthenticate, jwtLogin } = require("../tests/helpers/salesforceAuth");
+const { jwtAuthenticate, jwtLogin } = require("../../../tests/helpers/salesforceAuth");
 
 class AccountPage {
     constructor(page) {

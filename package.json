@@ -5,7 +5,10 @@
   "main": "index.js",
   "scripts": {
     "test:sauce": "cucumber-js --profile sauce",
-    "test:sauce:tag": "cucumber-js --profile sauce --tags"
+    "test:sauce:tag": "cucumber-js --profile sauce --tags",
+    "test:salesforce": "cucumber-js --profile salesforce",
+    "test:salesforce:tag": "cucumber-js --profile salesforce --tags",
+    "playwright": "npx playwright test"
   },
   "repository": {
     "type": "git",
