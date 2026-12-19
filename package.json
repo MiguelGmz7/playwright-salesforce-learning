@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:sauce": "cucumber-js --profile sauce",
+    "test:sauce:tag": "cucumber-js --profile sauce --tags"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/MiguelGmz7/playwright-salesforce-learning.git"

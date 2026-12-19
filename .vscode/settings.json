@@ -1,0 +1,4 @@
+{
+  "cucumber.features": ["SauceDemo/features/**/*.feature"],
+  "cucumber.glue": ["SauceDemo/sauceDemoPageObject/stepDefinitions/**/*.js"]
+}

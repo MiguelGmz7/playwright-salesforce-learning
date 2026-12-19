@@ -2,7 +2,7 @@ const { Given, When, Then, And } = require('@cucumber/cucumber')
 const { expect } = require('@playwright/test');
 const playwirght = require("playwright")
 const { chromium } = require('playwright');
-const { LoginPage } = require('../../sauceDemoPageObject/LoginPage');
+const { LoginPage } = require('../LoginPage');
 
 Given('the user is on the Sauce Demo login page', async function () {
   // Write code here that turns the phrase above into concrete actions

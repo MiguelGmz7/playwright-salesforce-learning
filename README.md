@@ -10,6 +10,7 @@ A personal learning project for exploring end-to-end test automation with [Playw
 |---|---|
 | [Node.js](https://nodejs.org/) | Runtime |
 | [@playwright/test](https://www.npmjs.com/package/@playwright/test) | Test framework & browser automation |
+| [@cucumber/cucumber](https://www.npmjs.com/package/@cucumber/cucumber) | BDD runner for the SauceDemo feature files |
 | [Obsidian](https://obsidian.md/) | Learning notebook (`Notebook/`) |
 
 ---
@@ -67,6 +68,96 @@ When the MFA code input appears:
 
 ---
 
+## SauceDemo BDD Tests (Cucumber + Playwright)
+
+Gherkin features live in `SauceDemo/features/`. Step definitions **and** hooks live together in `SauceDemo/sauceDemoPageObject/stepDefinitions/`, and the page object is [`LoginPage.js`](SauceDemo/sauceDemoPageObject/LoginPage.js).
+
+### Cucumber profile
+
+[`cucumber.js`](cucumber.js) defines a `sauce` profile:
+
+```js
+module.exports = {
+  sauce: {
+    paths: ['SauceDemo/features/**/*.feature'],
+    require: ['SauceDemo/sauceDemoPageObject/stepDefinitions/**/*.js'],
+  },
+};
+```
+
+The `require` glob loads every `.js` file in `stepDefinitions/`, so **steps and hooks share the same glue** — no separate glue for hooks is needed (`Before` / `After` / `AfterStep` are registered exactly like `Given` / `When` / `Then`).
+
+### Running scenarios
+
+```bash
+# Run everything in the SauceDemo profile
+npm run test:sauce
+# (same as) npx cucumber-js --profile sauce
+
+# Check what would run without launching a browser
+npx cucumber-js --profile sauce --dry-run
+```
+
+### Running by tag
+
+Available tags in [`loginSauceDemo.feature`](SauceDemo/features/loginSauceDemo.feature): `@login`, `@negative`, `@positive`, `@parameterisation`, `@foo`.
+
+```bash
+# One tag
+npx cucumber-js --profile sauce --tags "@positive"
+
+# Tag expressions
+npx cucumber-js --profile sauce --tags "@login and @negative"
+npx cucumber-js --profile sauce --tags "@positive or @parameterisation"
+npx cucumber-js --profile sauce --tags "@foo and not @negative"
+```
+
+Via npm scripts (defined in [`package.json`](package.json)):
+
+```bash
+npm run test:sauce
+npm run test:sauce:tag -- "@positive"
+```
+
+#### Why the `--` after the script name?
+
+`--` tells npm to stop parsing options and pass everything after it unchanged to the script. Without it npm may consume arguments that start with a dash (e.g. `--tags`, `--dry-run`) as its own options. A plain value like `"@positive"` is often appended even without `--`, but that depends on the npm version, so use `--` to be safe.
+
+To avoid typing it, add one script per tag, e.g.:
+
+```json
+"test:positive": "cucumber-js --profile sauce --tags @positive",
+"test:negative": "cucumber-js --profile sauce --tags @negative"
+```
+
+Or call `npx cucumber-js --profile sauce --tags "@positive"` directly (no npm layer, no `--` needed).
+
+### How tags affect the hooks
+
+[`hooksSauceDemo.js`](SauceDemo/sauceDemoPageObject/stepDefinitions/hooksSauceDemo.js):
+
+- `Before` — no tag filter, runs for every scenario (launches Chromium, creates context and page).
+- `After({ tags: "@foo" })` — only runs for scenarios tagged `@foo` (`@negative @foo` and `@positive @foo`).
+- `AfterStep` — saves a screenshot to `screenshots/` when a step fails.
+- Nothing closes the browser yet; add an untagged `After` calling `await this.browser.close()` if needed.
+
+### VS Code Cucumber extension: "Undefined step" warning
+
+If the editor reports `Undefined step: ... ([object Object])` on a step that exists, it is **not** a code problem. The extension only looks for glue in its default locations (e.g. `features/**/*.js`) and ignores the `sauce` profile in `cucumber.js`, so it never finds the files in `SauceDemo/sauceDemoPageObject/stepDefinitions/`. (`[object Object]` is a formatting bug in the extension's message.)
+
+Fix: [`.vscode/settings.json`](.vscode/settings.json) points the extension at the right paths:
+
+```json
+{
+  "cucumber.features": ["SauceDemo/features/**/*.feature"],
+  "cucumber.glue": ["SauceDemo/sauceDemoPageObject/stepDefinitions/**/*.js"]
+}
+```
+
+Reload the VS Code window afterwards. You can verify with `npx cucumber-js --profile sauce --dry-run`, which should report no undefined steps.
+
+---
+
 ## Project Structure
 
 ```
@@ -76,6 +167,16 @@ When the MFA code input appears:
 │   └── How to Create a Free developer edition.md
 ├── tests/
 │   └── myfirstest.spec.js             # First test (browser & page contexts)
+├── SauceDemo/
+│   ├── features/
+│   │   └── loginSauceDemo.feature     # Gherkin scenarios (tagged)
+│   └── sauceDemoPageObject/
+│       ├── LoginPage.js               # Page object
+│       └── stepDefinitions/
+│           ├── stepsSauceDemo.js      # Step definitions
+│           └── hooksSauceDemo.js      # Before / After / AfterStep hooks
+├── .vscode/settings.json              # Cucumber extension feature/glue paths
+├── cucumber.js                        # Cucumber profiles (`sauce`)
 ├── playwright.config.js               # Playwright configuration
 └── package.json
 ```
