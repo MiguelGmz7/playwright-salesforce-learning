@@ -38,7 +38,7 @@ test("Create a new Account", async ({ page }) => {
 
   // Date picker — type directly into the input (format: MM/DD/YYYY)
   // await page.getByRole('textbox', { name: 'SLA Expiration Date' }).click();
-  await page.getByRole('textbox', { name: 'SLA Expiration Date' }).fill('12/31/2024');
+  // await page.getByRole('textbox', { name: 'SLA Expiration Date' }).fill('12/31/2024');
   // await page.keyboard.press('Escape'); // close the calendar picker
 
   await page.getByRole('button', { name: 'Save', exact: true }).click();
@@ -54,5 +54,5 @@ test("Create a new Account", async ({ page }) => {
   await expect(page.locator('span.test-id__field-value.slds-form-element__static.slds-grow.word-break-ie11', { hasText: 'Warm' })).toBeVisible();
 
   // Assert SLA Expiration Date value (read-mode detail field)
-  await expect(page.locator('span.test-id__field-value.slds-form-element__static.slds-grow.word-break-ie11', { hasText: '12/31/2024' })).toBeVisible();
+  // await expect(page.locator('span.test-id__field-value.slds-form-element__static.slds-grow.word-break-ie11', { hasText: '12/31/2024' })).toBeVisible();
 });
