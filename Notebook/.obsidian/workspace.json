@@ -148,7 +148,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -210,8 +210,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "7c62197883aa3a5e",
@@ -318,8 +317,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "defe27e4b5c74f53",
+  "active": "49efe88fc0782fd3",
   "lastOpenFiles": [
+    "How to Create a Free developer edition.md",
+    "Connect Salesforce to Playwright.md",
     "test.md",
     "Tags.md",
     "Images/Pasted image 20261217083119.png",
@@ -332,10 +333,8 @@
     "Cucumber Hooks and Step Definition.md",
     "Cucumber Achitecture.md",
     "Images/Pasted image 20261215202053.png",
-    "Connect Salesforce to Playwright.md",
     "Images/Pasted image 20261206231034.png",
     "Images/Pasted image 20261206231003.png",
-    "How to Create a Free developer edition.md",
     "Setup.md",
     "How to use .env.md",
     "Locators.md",
