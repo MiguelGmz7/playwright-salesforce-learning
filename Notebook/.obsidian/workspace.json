@@ -15,7 +15,10 @@
               "state": {
                 "file": "Setup.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Setup"
@@ -151,14 +154,28 @@
               "state": {
                 "file": "Connect Salesforce to Playwright.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Connect Salesforce to Playwright"
             }
+          },
+          {
+            "id": "bce9c45052855a24",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
+            }
           }
-        ],
-        "currentTab": 10
+        ]
       }
     ],
     "direction": "vertical"
@@ -328,7 +345,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3a8c8b8cb0519c60",
+  "active": "35f0d1816dfd2acf",
   "lastOpenFiles": [
     "Notes.md",
     "Cucumber Achitecture.md",
